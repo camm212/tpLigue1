@@ -1,0 +1,87 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 2 oct. 2021, 12:26:35
+    Author     : perso
+*/
+
+input[type="text"]:valid, input[type="password"]:valid,input[type="email"]:valid {
+    border : solid 2px green;
+    background-image:  url("../images/yes.png");
+    background-position: right top;
+    background-repeat: no-repeat;
+}
+
+
+input[type="text"]:required:invalid, input[type="password"]:required:invalid, input[type="email"]:required:invalid  {
+    border : solid 2px red;
+    background-image:  url("../images/no.png");
+    background-position: right top;
+    background-repeat: no-repeat;
+    
+}
+/* =========================================
+   THÈME VIOLET PERSONNALISÉ
+   ========================================= */
+:root {
+    --violet-principal: #6f42c1;
+    --violet-fonce: #4c2889;
+    --violet-clair: #f3ebff;
+    --violet-bordure: #d8c2ff;
+}
+
+/* Surcharge des couleurs primaires Bootstrap */
+.bg-primary {
+    background-color: var(--violet-principal) !important;
+}
+
+.text-primary {
+    color: var(--violet-principal) !important;
+}
+
+.btn-primary {
+    background-color: var(--violet-principal) !important;
+    border-color: var(--violet-principal) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--violet-fonce) !important;
+    border-color: var(--violet-fonce) !important;
+}
+
+.btn-outline-primary {
+    color: var(--violet-principal) !important;
+    border-color: var(--violet-principal) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--violet-principal) !important;
+    color: #fff !important;
+}
+
+/* Liens et survol des cartes */
+a.nav-link {
+    color: var(--violet-fonce) !important;
+    font-weight: 500;
+}
+
+a.nav-link:hover {
+    color: var(--violet-principal) !important;
+}
+
+.card {
+    border-color: var(--violet-bordure);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1rem rgba(111, 66, 193, 0.15) !important;
+}
+
+
+
